@@ -110,3 +110,11 @@ Only these overlays belong in a narrative film: subtitles, move or power cards, 
 
 ## 9. Publish-ready assets
 See references/publish-assets.md for covers, copy, topics and the upload folder layout. For per-platform specs see the `cover-specs` skill (if you also installed it).
+
+## 10. Review questions a pass must answer
+An automated or AI review that only says "no defects" is not a review. Make it answer each question with timestamps, and fail the cut if any answer is "yes" or "not sure":
+- How many different narrator or host voices are in the film? Is there a voice that should not be there?
+- Does any presenter shot use a framing that was ruled out (for example a tight face close-up when half-body was specified)?
+- For every speaking shot: do the mouth shapes match the words? List each shot as match or no match.
+- Does each character keep the same voice across language versions?
+- Does any voice sound robotic or flat?
